@@ -9,7 +9,7 @@ export const SITE: Site = {
 };
 
 export const HOME: Metadata = {
-  TITLE: "Home",
+  TITLE: "خانه",
   DESCRIPTION: "Astro Micro is an accessible theme for Astro.",
 };
 
