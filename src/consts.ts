@@ -26,11 +26,15 @@ export const PROJECTS: Metadata = {
 
 export const SOCIALS: Socials = [
   {
-    NAME: "X (formerly Twitter)",
+    NAME: "توییتر",
     HREF: "https://twitter.com/IMatin0",
   },
   {
-    NAME: "GitHub",
+    NAME: "گیتهاب",
     HREF: "https://github.com/lunardestrier",
+  },
+  {
+    NAME: "تلگرام",
+    HREF: "https://t.me/LunarOnEarth",
   },
 ];
